@@ -1,0 +1,27 @@
+[
+  {
+    "company_id": 1002,
+    "name": "Yandex",
+    "url": "https://hh.ru/employer/1002"
+  },
+  {
+    "company_id": 1001,
+    "name": "Ozon Tech",
+    "url": "https://hh.ru/employer/1001"
+  },
+  {
+    "company_id": 1005,
+    "name": "Sber",
+    "url": "https://hh.ru/employer/1005"
+  },
+  {
+    "company_id": 1004,
+    "name": "Tinkoff",
+    "url": "https://hh.ru/employer/1004"
+  },
+  {
+    "company_id": 1003,
+    "name": "VK",
+    "url": "https://hh.ru/employer/1003"
+  }
+]
